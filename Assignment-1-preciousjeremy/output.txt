@@ -1,0 +1,124 @@
+precious@DESKTOP-2NAL4ED:~/bitcoin/build/bin$ ./bitcoind -daemon
+Bitcoin Core starting
+
+precious@DESKTOP-2NAL4ED:~/bitcoin/build/bin$ ./bitcoin-cli getblockchaininfo
+{
+  "chain": "main",
+  "blocks": 345680,
+  "headers": 919161,
+  "bestblockhash": "000000000000000000a66a0c462aadf6a707161762301ba4a9accc945b045dc7",
+  "bits": "18178d3a",
+  "target": "0000000000000000178d3a000000000000000000000000000000000000000000",
+  "difficulty": 46684376316.86029,
+  "time": 1425209254,
+  "mediantime": 1425204416,
+  "verificationprogress": 0.04862053620294021,
+  "initialblockdownload": true,
+  "chainwork": "000000000000000000000000000000000000000000050f29db048258c85c38d4",
+  "size_on_disk": 1004977716,
+  "pruned": true,
+  "pruneheight": 343666,
+  "automatic_pruning": true,
+  "prune_target_size": 1048576000,
+  "warnings": [
+    "This is a pre-release test build - use at your own risk - do not use for mining or merchant applications"
+  ]
+}
+
+precious@DESKTOP-2NAL4ED:~/bitcoin/build/bin$ ./bitcoin-cli createwallet "preciouswallet"
+{
+  "name": "preciouswallet"
+}
+
+
+precious@DESKTOP-2NAL4ED:~/bitcoin/build/bin$ ./bitcoin-cli getwalletinfo
+{
+  "walletname": "preciouswallet",
+  "walletversion": 169900,
+  "format": "sqlite",
+  "txcount": 0,
+  "keypoolsize": 4000,
+  "keypoolsize_hd_internal": 4000,
+  "paytxfee": 0.00000000,
+  "private_keys_enabled": true,
+  "avoid_reuse": false,
+  "scanning": false,
+  "descriptors": true,
+  "external_signer": false,
+  "blank": false,
+  "birthtime": 1760515769,
+  "flags": [
+    "last_hardened_xpub_cached",
+    "descriptor_wallet"
+  ],
+  "lastprocessedblock": {
+    "hash": "0000000000000000018aeabf3ea642c6759e7e3ebf2323fe937662e4917d23b3",
+    "height": 349704
+  }
+}
+
+precious@DESKTOP-2NAL4ED:~/bitcoin/build/bin$ ./bitcoin-cli getnetworkinfo
+{
+  "version": 309900,
+  "subversion": "/Satoshi:30.99.0/",
+  "protocolversion": 70016,
+  "localservices": "0000000000000c08",
+  "localservicesnames": [
+    "WITNESS",
+    "NETWORK_LIMITED",
+    "P2P_V2"
+  ],
+  "localrelay": true,
+  "timeoffset": -3,
+  "networkactive": true,
+  "connections": 10,
+  "connections_in": 0,
+  "connections_out": 10,
+  "networks": [
+    {
+      "name": "ipv4",
+      "limited": false,
+      "reachable": true,
+      "proxy": "",
+      "proxy_randomize_credentials": false
+    },
+    {
+      "name": "ipv6",
+      "limited": false,
+      "reachable": true,
+      "proxy": "",
+      "proxy_randomize_credentials": false
+    },
+    {
+      "name": "onion",
+      "limited": true,
+      "reachable": false,
+      "proxy": "",
+      "proxy_randomize_credentials": false
+    },
+    {
+      "name": "i2p",
+      "limited": true,
+      "reachable": false,
+      "proxy": "",
+      "proxy_randomize_credentials": false
+    },
+    {
+      "name": "cjdns",
+      "limited": true,
+      "reachable": false,
+      "proxy": "",
+      "proxy_randomize_credentials": false
+    }
+  ],
+  "relayfee": 0.00000100,
+  "incrementalfee": 0.00000100,
+  "localaddresses": [
+  ],
+  "warnings": [
+    "This is a pre-release test build - use at your own risk - do not use for mining or merchant applications"
+  ]
+}
+
+precious@DESKTOP-2NAL4ED:~/bitcoin/build/bin$ ./bitcoin-cli getnewaddress "personal" bech32
+bc1qe3hule5sw77ddn68wxxs95h335e8h8ukjtc2qv
